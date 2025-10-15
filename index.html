@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enchanter Primary School</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="logo-card">
+        <div class="badge">
+          <svg
+            class="badge-ring"
+            viewBox="0 0 320 320"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <defs>
+              <linearGradient
+                id="ringGradient"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#7fbdff" />
+                <stop offset="100%" stop-color="#8cf5d0" />
+              </linearGradient>
+              <linearGradient
+                id="wandGradient"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#ffb347" />
+                <stop offset="100%" stop-color="#ff6f91" />
+              </linearGradient>
+            </defs>
+            <circle
+              class="badge-ring__shadow"
+              cx="160"
+              cy="168"
+              r="128"
+              fill="none"
+              stroke="#0b3a67"
+              stroke-width="20"
+              stroke-opacity="0.08"
+            />
+            <circle
+              cx="160"
+              cy="160"
+              r="120"
+              fill="none"
+              stroke="url(#ringGradient)"
+              stroke-width="28"
+              stroke-linecap="round"
+            />
+            <path
+              d="M160 52c-40 0-72 32-72 72s32 72 72 72 72-32 72-72-32-72-72-72Z"
+              fill="#ffffff"
+              opacity="0.9"
+            />
+            <g class="sparkles">
+              <path
+                d="M160 94l6.4 18.6 18.6 6.4-18.6 6.4-6.4 18.6-6.4-18.6-18.6-6.4 18.6-6.4z"
+                fill="#ffd166"
+              />
+              <path
+                d="M115 136l4.3 12.3 12.3 4.3-12.3 4.3-4.3 12.3-4.3-12.3-12.3-4.3 12.3-4.3z"
+                fill="#7cdeff"
+              />
+              <path
+                d="M205 126l3.6 10.2 10.2 3.6-10.2 3.6-3.6 10.2-3.6-10.2-10.2-3.6 10.2-3.6z"
+                fill="#b5f785"
+              />
+            </g>
+            <g class="wand">
+              <rect
+                x="146"
+                y="160"
+                width="28"
+                height="90"
+                rx="14"
+                fill="url(#wandGradient)"
+              />
+              <circle
+                cx="160"
+                cy="160"
+                r="20"
+                fill="#ffffff"
+                stroke="#ff8fab"
+                stroke-width="6"
+              />
+              <g class="wand-gleam">
+                <path
+                  d="M160 146c4.5 0 8.1-3.6 8.1-8.1s-3.6-8.1-8.1-8.1-8.1 3.6-8.1 8.1 3.6 8.1 8.1 8.1Z"
+                  fill="#ffe8f1"
+                />
+                <path
+                  d="M160 184c4.5 0 8.1-3.6 8.1-8.1s-3.6-8.1-8.1-8.1-8.1 3.6-8.1 8.1 3.6 8.1 8.1 8.1Z"
+                  fill="#ffe8f1"
+                />
+              </g>
+            </g>
+          </svg>
+        </div>
+        <h1 class="wordmark">
+          <span class="wordmark__top">Enchanter</span>
+          <span class="wordmark__bottom">Primary School</span>
+        </h1>
+        <p class="tagline">Where imagination sparks bright futures</p>
+      </section>
+    </main>
+  </body>
+</html>
